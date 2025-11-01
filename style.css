@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 24px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.nav-bar{
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;  
+}
+.nav-bar ul li{
+    display: inline;
+    padding: 20px;
+    margin: 20px;
+
+}
+.nav-bar ul li a{
+    text-decoration: none;
+}
+.nav-bar ul li a:hover{
+    background-color: chartreuse ;
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 40px;
+}
+.sign-in a{
+    text-decoration: none;
+}
+.sign-in a:hover{
+    background-color:chartreuse ;
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 40px;
+}
+.sign-up a{
+    text-decoration: none;
+    border: 2px solid darkgrey;
+    border-radius: 40px;
+    padding: 10px;
+    background-color: aqua;
+}
+.sign-up a:hover{
+    background-color:chartreuse ;
+}
+.logo:hover{
+    background-color:chartreuse;
+    border: 1px solid;
+    border-radius: 40px;
+    padding: 10px;
+}
